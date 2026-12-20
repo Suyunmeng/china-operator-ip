@@ -62,7 +62,9 @@ prepare_whois_file url:
   output="data/whois/${name}"
   temporary="${output}.part"
   rm -f "${temporary}"
-  curl --fail --location --retry 3 --output "${temporary}" "{{url}}"
+  curl --fail --location --retry 3 --retry-all-errors \
+    --write-out '%{onerror}%{stderr}WHOIS download failed: %{url_effective}\n' \
+    --output "${temporary}" "${url}"
   test -s "${temporary}"
   gzip -t "${temporary}"
   mv "${temporary}" "${output}"
