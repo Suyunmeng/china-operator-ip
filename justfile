@@ -36,7 +36,9 @@ prepare_rib collector:
   output="data/bgp/rib-{{collector}}${suffix}"
   temporary="${output}.part"
   rm -f "${temporary}"
-  curl --fail --location --retry 3 --continue-at - --output "${temporary}" "${url}"
+  curl --fail --location --retry 5 --retry-all-errors \
+    --connect-timeout 30 --max-time 1800 --continue-at - \
+    --output "${temporary}" "${url}"
   test -s "${temporary}"
   mv "${temporary}" "${output}"
   printf '%s\n' "${url}" > "${output}.source"
@@ -62,7 +64,8 @@ prepare_whois_file url:
   output="data/whois/${name}"
   temporary="${output}.part"
   rm -f "${temporary}"
-  curl --fail --location --retry 3 --retry-all-errors \
+  curl --fail --location --retry 5 --retry-all-errors \
+    --connect-timeout 30 --max-time 1800 \
     --write-out '%{onerror}%{stderr}WHOIS download failed: %{url_effective}\n' \
     --output "${temporary}" "${url}"
   test -s "${temporary}"
