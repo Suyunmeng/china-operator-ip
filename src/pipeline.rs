@@ -239,6 +239,7 @@ pub fn merge_generate(
     artifact_paths: &[PathBuf],
 ) -> Result<PipelineSummary> {
     let config = Config::load(&options.rule_file)?;
+    eprintln!("Merging {} BGP shard artifacts", artifact_paths.len());
     let artifacts = merge_bgp_artifacts(
         artifact_paths,
         &sha256_file(&options.rule_file)?,
@@ -446,29 +447,32 @@ fn generate(
     observations: BTreeMap<IpNet, crate::model::BgpObservation>,
     announced_prefixes: BTreeSet<IpNet>,
 ) -> Result<PipelineSummary> {
-    let announced_prefixes = AnnouncedPrefixIndex::from_prefixes(announced_prefixes);
-    if observations.is_empty() {
+    let observation_count = observations.len();
+    if observation_count == 0 {
         anyhow::bail!("no announced origin prefixes found in the supplied MRT files");
     }
+    eprintln!("Loading WHOIS for {observation_count} BGP prefixes");
     let whois = WhoisIndex::load(&options.whois_files)?;
     if whois.is_empty() {
         anyhow::bail!("no RIR WHOIS inetnum/inet6num records were loaded");
     }
     let geo = GeoIndex::load_optional(options.geo_file.as_deref())?;
     let families = infer_families(config, &observations, whois.asns());
-    let non_announced_records: Vec<_> = whois
-        .prefixes()
-        .filter(|record| {
-            record.country.as_deref().is_some_and(|country| {
-                country.eq_ignore_ascii_case(&config.settings.domestic_country)
-            })
-        })
-        .collect();
+    let announced_prefixes = AnnouncedPrefixIndex::from_prefixes(announced_prefixes);
+    // Keep exact observation membership independently of the announcement index.
+    let observed_prefixes: BTreeSet<_> = observations.keys().copied().collect();
+    let non_announced_records = whois.prefixes().filter(|record| {
+        record
+            .country
+            .as_deref()
+            .is_some_and(|country| country.eq_ignore_ascii_case(&config.settings.domestic_country))
+    });
+    eprintln!("Classifying BGP prefixes");
     let mut classified = Vec::new();
     let mut rejected_without_whois = 0;
     let mut rejected_unclassified = 0;
 
-    for observation in observations.values() {
+    for observation in observations.into_values() {
         let Some(owner_record) = whois.lookup(observation.prefix) else {
             rejected_without_whois += 1;
             continue;
@@ -476,7 +480,7 @@ fn generate(
         let geo_location = geo.lookup(observation.prefix);
         let Some(classification) = classify(
             config,
-            Some(observation),
+            Some(&observation),
             Some(owner_record),
             whois.asns(),
             &families,
@@ -485,7 +489,7 @@ fn generate(
             rejected_unclassified += 1;
             continue;
         };
-        let observed_final_upstream_asn = final_upstream_asns(observation);
+        let observed_final_upstream_asn = final_upstream_asns(&observation);
         let include_in_china = is_configured_china_asset(config, &classification.asset)
             || !observed_final_upstream_asn.is_empty();
         let family_names: Vec<_> = observation
@@ -546,13 +550,13 @@ fn generate(
             PrefixPathMetadata {
                 prefix: observation.prefix,
                 origin_asn: observation.origin_asns.iter().copied().collect(),
-                asn_path: observation.asn_path.clone(),
-                transit_asn: observation.transit_asns.iter().copied().collect(),
+                asn_path: observation.asn_path,
+                transit_asn: observation.transit_asns.into_iter().collect(),
                 observed_immediate_upstream_asn,
                 immediate_upstream_evidence_complete,
                 observed_final_upstream_asn,
                 peer_asn: observation.peer_asns.iter().copied().collect(),
-                collectors: observation.collectors.iter().cloned().collect(),
+                collectors: observation.collectors.into_iter().collect(),
                 last_seen: observation.last_seen,
             },
         ));
@@ -580,7 +584,7 @@ fn generate(
         }
         let prefixes = if rule.exclude_announced {
             announced_prefixes.unannounced_fragments(prefix)
-        } else if observations.contains_key(&prefix) {
+        } else if observed_prefixes.contains(&prefix) {
             Vec::new()
         } else {
             vec![prefix]
@@ -637,11 +641,16 @@ fn generate(
             ));
         }
     }
+    drop(whois);
+    drop(geo);
+    drop(observed_prefixes);
+    drop(announced_prefixes);
+    eprintln!("Writing {} classified prefixes", classified.len());
     classified.sort_by_key(|(owner, _, _)| owner.prefix);
     write_all(&options.output_dir, config, &classified, &families)?;
 
     Ok(PipelineSummary {
-        announced_prefixes: observations.len(),
+        announced_prefixes: observation_count,
         classified_prefixes: classified.len(),
         rejected_without_whois,
         rejected_unclassified,
