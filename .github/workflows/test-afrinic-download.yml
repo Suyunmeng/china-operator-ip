@@ -11,7 +11,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          url="https://ftp.afrinic.net/pub/dbase/afrinic.db.gz"
+          url="https://afrinicftp.syuncloud.eu.org/pub/dbase/afrinic.db.gz"
           tmp="$(mktemp)"
           trap 'rm -f "$tmp"' EXIT
           curl --fail --location --retry 5 --retry-all-errors \
