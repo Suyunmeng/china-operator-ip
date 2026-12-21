@@ -459,8 +459,6 @@ fn generate(
     let geo = GeoIndex::load_optional(options.geo_file.as_deref())?;
     let families = infer_families(config, &observations, whois.asns());
     let announced_prefixes = AnnouncedPrefixIndex::from_prefixes(announced_prefixes);
-    // Keep exact observation membership independently of the announcement index.
-    let observed_prefixes: BTreeSet<_> = observations.keys().copied().collect();
     let non_announced_records = whois.prefixes().filter(|record| {
         record
             .country
@@ -471,7 +469,87 @@ fn generate(
     let mut classified = Vec::new();
     let mut rejected_without_whois = 0;
     let mut rejected_unclassified = 0;
-
+    for record in non_announced_records {
+        let prefix = record
+            .prefix
+            .expect("WHOIS prefix record must contain a prefix");
+        let geo_location = geo.lookup(prefix);
+        let Some(classification) = classify(
+            config,
+            None,
+            Some(record),
+            whois.asns(),
+            &families,
+            geo_location,
+        ) else {
+            continue;
+        };
+        let Some(rule) = config.assets.get(&classification.asset) else {
+            continue;
+        };
+        if rule.require_announced {
+            continue;
+        }
+        let prefixes = if rule.exclude_announced {
+            announced_prefixes.unannounced_fragments(prefix)
+        } else if observations.contains_key(&prefix) {
+            Vec::new()
+        } else {
+            vec![prefix]
+        };
+        for prefix in prefixes {
+            classified.push((
+                PrefixMetadata {
+                    prefix,
+                    announced: false,
+                    ip_version: if prefix.addr().is_ipv4() { 4 } else { 6 },
+                    asset: classification.asset.clone(),
+                    origin_asn: Vec::new(),
+                    asn_path: Vec::new(),
+                    owner: classification.owner.clone(),
+                    asset_type: classification.asset_type.clone(),
+                    include_in_china: false,
+                    operator_family: classification.operator_family.clone(),
+                    observed_immediate_upstream_asn: Vec::new(),
+                    immediate_upstream_evidence_complete: false,
+                    observed_final_upstream_asn: Vec::new(),
+                    whois_org: record.whois_org.clone(),
+                    org_id: record.org_id.clone(),
+                    maintainer: record.maintainers.clone(),
+                    netname: record.netname.clone(),
+                    rir: record.rir.clone(),
+                    country: record.country.clone(),
+                    geo_location: geo_location.cloned(),
+                    match_rule: classification.match_rule.clone(),
+                    match_source: classification.match_source.clone(),
+                    confidence_score: classification.confidence_score,
+                    last_seen: 0,
+                },
+                PrefixAsnMetadata {
+                    prefix,
+                    origin_asn: Vec::new(),
+                    observed_origin_asn: Vec::new(),
+                    origin_asn_family: Vec::new(),
+                    peer_asn: Vec::new(),
+                    collectors: Vec::new(),
+                    last_seen: 0,
+                },
+                PrefixPathMetadata {
+                    prefix,
+                    origin_asn: Vec::new(),
+                    asn_path: Vec::new(),
+                    transit_asn: Vec::new(),
+                    observed_immediate_upstream_asn: Vec::new(),
+                    immediate_upstream_evidence_complete: false,
+                    observed_final_upstream_asn: Vec::new(),
+                    peer_asn: Vec::new(),
+                    collectors: Vec::new(),
+                    last_seen: 0,
+                },
+            ));
+        }
+    }
+    eprintln!("Classifying BGP prefixes");
     for observation in observations.into_values() {
         let Some(owner_record) = whois.lookup(observation.prefix) else {
             rejected_without_whois += 1;
@@ -561,89 +639,8 @@ fn generate(
             },
         ));
     }
-    for record in non_announced_records {
-        let prefix = record
-            .prefix
-            .expect("WHOIS prefix record must contain a prefix");
-        let geo_location = geo.lookup(prefix);
-        let Some(classification) = classify(
-            config,
-            None,
-            Some(record),
-            whois.asns(),
-            &families,
-            geo_location,
-        ) else {
-            continue;
-        };
-        let Some(rule) = config.assets.get(&classification.asset) else {
-            continue;
-        };
-        if rule.require_announced {
-            continue;
-        }
-        let prefixes = if rule.exclude_announced {
-            announced_prefixes.unannounced_fragments(prefix)
-        } else if observed_prefixes.contains(&prefix) {
-            Vec::new()
-        } else {
-            vec![prefix]
-        };
-        for prefix in prefixes {
-            classified.push((
-                PrefixMetadata {
-                    prefix,
-                    announced: false,
-                    ip_version: if prefix.addr().is_ipv4() { 4 } else { 6 },
-                    asset: classification.asset.clone(),
-                    origin_asn: Vec::new(),
-                    asn_path: Vec::new(),
-                    owner: classification.owner.clone(),
-                    asset_type: classification.asset_type.clone(),
-                    include_in_china: false,
-                    operator_family: classification.operator_family.clone(),
-                    observed_immediate_upstream_asn: Vec::new(),
-                    immediate_upstream_evidence_complete: false,
-                    observed_final_upstream_asn: Vec::new(),
-                    whois_org: record.whois_org.clone(),
-                    org_id: record.org_id.clone(),
-                    maintainer: record.maintainers.clone(),
-                    netname: record.netname.clone(),
-                    rir: record.rir.clone(),
-                    country: record.country.clone(),
-                    geo_location: geo_location.cloned(),
-                    match_rule: classification.match_rule.clone(),
-                    match_source: classification.match_source.clone(),
-                    confidence_score: classification.confidence_score,
-                    last_seen: 0,
-                },
-                PrefixAsnMetadata {
-                    prefix,
-                    origin_asn: Vec::new(),
-                    observed_origin_asn: Vec::new(),
-                    origin_asn_family: Vec::new(),
-                    peer_asn: Vec::new(),
-                    collectors: Vec::new(),
-                    last_seen: 0,
-                },
-                PrefixPathMetadata {
-                    prefix,
-                    origin_asn: Vec::new(),
-                    asn_path: Vec::new(),
-                    transit_asn: Vec::new(),
-                    observed_immediate_upstream_asn: Vec::new(),
-                    immediate_upstream_evidence_complete: false,
-                    observed_final_upstream_asn: Vec::new(),
-                    peer_asn: Vec::new(),
-                    collectors: Vec::new(),
-                    last_seen: 0,
-                },
-            ));
-        }
-    }
     drop(whois);
     drop(geo);
-    drop(observed_prefixes);
     drop(announced_prefixes);
     eprintln!("Writing {} classified prefixes", classified.len());
     classified.sort_by_key(|(owner, _, _)| owner.prefix);
