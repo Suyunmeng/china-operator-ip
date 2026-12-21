@@ -1,0 +1,22 @@
+name: Test AFRINIC download
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download AFRINIC WHOIS snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          url="https://ftp.afrinic.net/pub/dbase/afrinic.db.gz"
+          tmp="$(mktemp)"
+          trap 'rm -f "$tmp"' EXIT
+          curl --fail --location --retry 5 --retry-all-errors \
+            --connect-timeout 30 --max-time 1800 \
+            --output "$tmp" "$url"
+          test -s "$tmp"
+          gzip -t "$tmp"
+          stat --printf='Downloaded %s bytes\n' "$tmp"
