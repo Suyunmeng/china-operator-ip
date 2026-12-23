@@ -262,6 +262,13 @@ jobs:
           pattern: bgp-shard-*
           path: source/artifacts
           merge-multiple: true
+      - name: Add swap for merge memory headroom
+        run: |
+          sudo fallocate -l 8G /swapfile
+          sudo chmod 600 /swapfile
+          sudo mkswap /swapfile
+          sudo swapon /swapfile
+          free -h
       - name: Merge shards and generate complete database
         working-directory: source
         env:
