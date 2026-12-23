@@ -359,17 +359,6 @@
     ]
   },
   {
-    "asn": 4642,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 4646,
     "family": "cernet",
     "asset": "cernet",
@@ -755,6 +744,17 @@
     ]
   },
   {
+    "asn": 4845,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 4847,
     "family": "chinanet",
     "asset": "chinanet",
@@ -1031,6 +1031,17 @@
     ]
   },
   {
+    "asn": 7546,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 7573,
     "family": "chinanet",
     "asset": "chinanet",
@@ -1264,17 +1275,6 @@
     ]
   },
   {
-    "asn": 7700,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 7713,
     "family": "cernet",
     "asset": "cernet",
@@ -1287,8 +1287,8 @@
   },
   {
     "asn": 8100,
-    "family": "chinanet",
-    "asset": "chinanet",
+    "family": "cernet",
+    "asset": "cernet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -1780,17 +1780,6 @@
     ]
   },
   {
-    "asn": 9434,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 9450,
     "family": "chinanet",
     "asset": "chinanet",
@@ -1858,6 +1847,17 @@
   },
   {
     "asn": 9507,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 9515,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -2350,6 +2350,17 @@
     ]
   },
   {
+    "asn": 10080,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 10082,
     "family": "cernet",
     "asset": "cernet",
@@ -2561,17 +2572,6 @@
   },
   {
     "asn": 10148,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 10202,
     "family": "chinanet",
     "asset": "chinanet",
     "score": 70,
@@ -3055,6 +3055,17 @@
     ]
   },
   {
+    "asn": 17667,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 17705,
     "family": "chinanet",
     "asset": "chinanet",
@@ -3338,8 +3349,8 @@
   },
   {
     "asn": 17976,
-    "family": "chinanet",
-    "asset": "chinanet",
+    "family": "cernet",
+    "asset": "cernet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -3483,17 +3494,6 @@
     "asn": 18119,
     "family": "cernet",
     "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 18159,
-    "family": "chinanet",
-    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -3780,17 +3780,6 @@
     ]
   },
   {
-    "asn": 23747,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 23749,
     "family": "cernet",
     "asset": "cernet",
@@ -4014,6 +4003,19 @@
     ]
   },
   {
+    "asn": 23911,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 100,
+    "depth": 1,
+    "evidence": [
+      "domestic-asn-whois",
+      "asn-organisation-rule",
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 23913,
     "family": "cernet",
     "asset": "cernet",
@@ -4138,17 +4140,6 @@
     "asn": 24016,
     "family": "chinanet",
     "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 24017,
-    "family": "cernet",
-    "asset": "cernet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -4316,6 +4307,17 @@
     "asn": 24305,
     "family": "cernet",
     "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 24309,
+    "family": "chinanet",
+    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -4567,19 +4569,6 @@
     ]
   },
   {
-    "asn": 24368,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 100,
-    "depth": 1,
-    "evidence": [
-      "domestic-asn-whois",
-      "asn-organisation-rule",
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 24369,
     "family": "cernet",
     "asset": "cernet",
@@ -4630,19 +4619,8 @@
   },
   {
     "asn": 24396,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 24398,
-    "family": "chinanet",
-    "asset": "chinanet",
+    "family": "cernet",
+    "asset": "cernet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -4773,17 +4751,6 @@
     "asn": 24449,
     "family": "cernet",
     "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 24462,
-    "family": "chinanet",
-    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -5116,6 +5083,17 @@
     ]
   },
   {
+    "asn": 38051,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 38076,
     "family": "chinanet",
     "asset": "chinanet",
@@ -5249,6 +5227,17 @@
   },
   {
     "asn": 38195,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 38211,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -5836,17 +5825,6 @@
     ]
   },
   {
-    "asn": 38862,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 38880,
     "family": "cernet",
     "asset": "cernet",
@@ -6426,6 +6404,17 @@
     ]
   },
   {
+    "asn": 45494,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 45496,
     "family": "cernet",
     "asset": "cernet",
@@ -6527,8 +6516,8 @@
   },
   {
     "asn": 45590,
-    "family": "chinanet",
-    "asset": "chinanet",
+    "family": "cernet",
+    "asset": "cernet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -6636,9 +6625,9 @@
     ]
   },
   {
-    "asn": 45753,
-    "family": "cernet",
-    "asset": "cernet",
+    "asn": 45736,
+    "family": "chinanet",
+    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -6749,28 +6738,6 @@
     "asn": 45839,
     "family": "cernet",
     "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 45852,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 45855,
-    "family": "chinanet",
-    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -6943,17 +6910,6 @@
     "asn": 55334,
     "family": "cernet",
     "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 55343,
-    "family": "chinanet",
-    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -7150,8 +7106,8 @@
   },
   {
     "asn": 55636,
-    "family": "chinanet",
-    "asset": "chinanet",
+    "family": "cernet",
+    "asset": "cernet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -7230,17 +7186,6 @@
     "asn": 55720,
     "family": "cernet",
     "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 55750,
-    "family": "chinanet",
-    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -7437,6 +7382,17 @@
   },
   {
     "asn": 55933,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 55943,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -7651,6 +7607,17 @@
     ]
   },
   {
+    "asn": 56077,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 56081,
     "family": "chinanet",
     "asset": "chinanet",
@@ -7850,6 +7817,17 @@
   },
   {
     "asn": 56229,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 56262,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -8080,17 +8058,6 @@
     "evidence": [
       "domestic-asn-whois",
       "asn-organisation-rule",
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 58473,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
       "shared-maintainer",
       "origin-side-bgp-adjacency"
     ]
@@ -8337,6 +8304,17 @@
     ]
   },
   {
+    "asn": 58610,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 58611,
     "family": "chinanet",
     "asset": "chinanet",
@@ -8546,17 +8524,6 @@
     "depth": 1,
     "evidence": [
       "asn-organisation-rule",
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 58810,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
       "shared-maintainer",
       "origin-side-bgp-adjacency"
     ]
@@ -9183,17 +9150,6 @@
     ]
   },
   {
-    "asn": 64033,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 64044,
     "family": "cernet",
     "asset": "cernet",
@@ -9336,17 +9292,6 @@
     ]
   },
   {
-    "asn": 131188,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 131189,
     "family": "cernet",
     "asset": "cernet",
@@ -9460,6 +9405,17 @@
   },
   {
     "asn": 131294,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 131297,
     "family": "chinanet",
     "asset": "chinanet",
     "score": 70,
@@ -9638,17 +9594,6 @@
   },
   {
     "asn": 131996,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 132021,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -9919,17 +9864,6 @@
     ]
   },
   {
-    "asn": 132233,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 132242,
     "family": "chinanet",
     "asset": "chinanet",
@@ -10019,6 +9953,17 @@
   },
   {
     "asn": 132296,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 132299,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -10150,14 +10095,14 @@
     ]
   },
   {
-    "asn": 132385,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
+    "asn": 132389,
+    "family": "cmcc",
+    "asset": "cmcc",
+    "score": 100,
+    "depth": 1,
     "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
+      "asn-organisation-rule",
+      "shared-maintainer"
     ]
   },
   {
@@ -10184,6 +10129,17 @@
   },
   {
     "asn": 132405,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 132418,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -10465,7 +10421,7 @@
     ]
   },
   {
-    "asn": 132694,
+    "asn": 132688,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -10477,6 +10433,17 @@
   },
   {
     "asn": 132696,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 132714,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -10766,17 +10733,6 @@
     ]
   },
   {
-    "asn": 133114,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 133115,
     "family": "cernet",
     "asset": "cernet",
@@ -10979,6 +10935,17 @@
     ]
   },
   {
+    "asn": 133217,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 133219,
     "family": "cernet",
     "asset": "cernet",
@@ -11101,17 +11068,6 @@
     ]
   },
   {
-    "asn": 133403,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 133417,
     "family": "cernet",
     "asset": "cernet",
@@ -11146,17 +11102,6 @@
   },
   {
     "asn": 133434,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 133448,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -11235,9 +11180,9 @@
     ]
   },
   {
-    "asn": 133504,
-    "family": "cernet",
-    "asset": "cernet",
+    "asn": 133484,
+    "family": "chinanet",
+    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -11246,7 +11191,7 @@
     ]
   },
   {
-    "asn": 133524,
+    "asn": 133504,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -11626,7 +11571,29 @@
     ]
   },
   {
+    "asn": 134077,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 134078,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 134084,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -11651,6 +11618,17 @@
     "asn": 134090,
     "family": "chinanet",
     "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 134094,
+    "family": "cernet",
+    "asset": "cernet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -12011,29 +11989,7 @@
     ]
   },
   {
-    "asn": 134449,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 134451,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 134457,
     "family": "chinanet",
     "asset": "chinanet",
     "score": 70,
@@ -12066,7 +12022,29 @@
     ]
   },
   {
+    "asn": 134497,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 134509,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 134518,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -12080,17 +12058,6 @@
     "asn": 134521,
     "family": "cernet",
     "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 134523,
-    "family": "chinanet",
-    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -12137,8 +12104,8 @@
   },
   {
     "asn": 134544,
-    "family": "chinanet",
-    "asset": "chinanet",
+    "family": "cernet",
+    "asset": "cernet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -12756,17 +12723,6 @@
     ]
   },
   {
-    "asn": 135059,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 135060,
     "family": "cernet",
     "asset": "cernet",
@@ -12792,17 +12748,6 @@
   },
   {
     "asn": 135063,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 135066,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -13179,6 +13124,17 @@
     ]
   },
   {
+    "asn": 135421,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 135423,
     "family": "cernet",
     "asset": "cernet",
@@ -13248,6 +13204,17 @@
   },
   {
     "asn": 135526,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 135529,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -13336,17 +13303,6 @@
     ]
   },
   {
-    "asn": 135594,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 135607,
     "family": "cernet",
     "asset": "cernet",
@@ -13425,6 +13381,17 @@
   },
   {
     "asn": 135895,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 136001,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -13742,17 +13709,6 @@
     ]
   },
   {
-    "asn": 136251,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 136255,
     "family": "cernet",
     "asset": "cernet",
@@ -14039,6 +13995,17 @@
     ]
   },
   {
+    "asn": 136574,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 136582,
     "family": "chinanet",
     "asset": "chinanet",
@@ -14075,17 +14042,6 @@
     "asn": 136736,
     "family": "chinanet",
     "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 136741,
-    "family": "cernet",
-    "asset": "cernet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -14394,17 +14350,6 @@
     ]
   },
   {
-    "asn": 136994,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 137000,
     "family": "cernet",
     "asset": "cernet",
@@ -14529,17 +14474,6 @@
     "asn": 137193,
     "family": "cernet",
     "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 137196,
-    "family": "chinanet",
-    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -14695,7 +14629,29 @@
     ]
   },
   {
-    "asn": 137405,
+    "asn": 137406,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 137409,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 137426,
     "family": "chinanet",
     "asset": "chinanet",
     "score": 70,
@@ -14706,7 +14662,7 @@
     ]
   },
   {
-    "asn": 137409,
+    "asn": 137443,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -14751,17 +14707,6 @@
   },
   {
     "asn": 137507,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 137509,
     "family": "chinanet",
     "asset": "chinanet",
     "score": 70,
@@ -14843,17 +14788,6 @@
     "asn": 137562,
     "family": "cernet",
     "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 137563,
-    "family": "chinanet",
-    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -15104,6 +15038,17 @@
     ]
   },
   {
+    "asn": 137841,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 137847,
     "family": "cernet",
     "asset": "cernet",
@@ -15206,17 +15151,6 @@
     "asn": 137897,
     "family": "cernet",
     "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 137913,
-    "family": "chinanet",
-    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -15681,17 +15615,6 @@
     ]
   },
   {
-    "asn": 138400,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 138407,
     "family": "cmcc",
     "asset": "cmcc",
@@ -15956,6 +15879,17 @@
     ]
   },
   {
+    "asn": 138613,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 138627,
     "family": "cernet",
     "asset": "cernet",
@@ -16003,6 +15937,17 @@
   },
   {
     "asn": 138647,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 138654,
     "family": "chinanet",
     "asset": "chinanet",
     "score": 70,
@@ -16091,6 +16036,17 @@
     ]
   },
   {
+    "asn": 138929,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 138945,
     "family": "chinanet",
     "asset": "chinanet",
@@ -16149,17 +16105,6 @@
   },
   {
     "asn": 138968,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 138970,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -16266,6 +16211,17 @@
     "asn": 139009,
     "family": "cernet",
     "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 139011,
+    "family": "chinanet",
+    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -16424,17 +16380,6 @@
     ]
   },
   {
-    "asn": 139238,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 139241,
     "family": "cernet",
     "asset": "cernet",
@@ -16447,6 +16392,17 @@
   },
   {
     "asn": 139242,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 139248,
     "family": "chinanet",
     "asset": "chinanet",
     "score": 70,
@@ -16643,6 +16599,17 @@
     "evidence": [
       "asn-organisation-rule",
       "shared-maintainer"
+    ]
+  },
+  {
+    "asn": 139623,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
     ]
   },
   {
@@ -16984,8 +16951,8 @@
   },
   {
     "asn": 139923,
-    "family": "chinanet",
-    "asset": "chinanet",
+    "family": "cernet",
+    "asset": "cernet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -17062,6 +17029,17 @@
     "evidence": [
       "domestic-asn-whois",
       "asn-organisation-rule",
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 140096,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
       "shared-maintainer",
       "origin-side-bgp-adjacency"
     ]
@@ -18596,6 +18574,17 @@
     ]
   },
   {
+    "asn": 140577,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 140583,
     "family": "cernet",
     "asset": "cernet",
@@ -18654,6 +18643,17 @@
     "asn": 140627,
     "family": "cernet",
     "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 140631,
+    "family": "chinanet",
+    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -18899,6 +18899,17 @@
     ]
   },
   {
+    "asn": 140710,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 140716,
     "family": "unicom",
     "asset": "unicom",
@@ -19125,6 +19136,17 @@
     ]
   },
   {
+    "asn": 140870,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 140881,
     "family": "cernet",
     "asset": "cernet",
@@ -19155,6 +19177,17 @@
     "evidence": [
       "domestic-asn-whois",
       "asn-organisation-rule",
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 140892,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
       "shared-maintainer",
       "origin-side-bgp-adjacency"
     ]
@@ -19362,17 +19395,6 @@
     ]
   },
   {
-    "asn": 141000,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 141006,
     "family": "chinanet",
     "asset": "chinanet",
@@ -19454,9 +19476,9 @@
     ]
   },
   {
-    "asn": 141174,
-    "family": "cernet",
-    "asset": "cernet",
+    "asn": 141167,
+    "family": "chinanet",
+    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -19465,9 +19487,9 @@
     ]
   },
   {
-    "asn": 141186,
-    "family": "chinanet",
-    "asset": "chinanet",
+    "asn": 141174,
+    "family": "cernet",
+    "asset": "cernet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -19959,7 +19981,29 @@
     ]
   },
   {
+    "asn": 142116,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 142118,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 142125,
     "family": "chinanet",
     "asset": "chinanet",
     "score": 70,
@@ -20126,9 +20170,9 @@
     ]
   },
   {
-    "asn": 142435,
-    "family": "chinanet",
-    "asset": "chinanet",
+    "asn": 142433,
+    "family": "cernet",
+    "asset": "cernet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -20137,13 +20181,12 @@
     ]
   },
   {
-    "asn": 142553,
+    "asn": 142435,
     "family": "chinanet",
     "asset": "chinanet",
-    "score": 80,
+    "score": 70,
     "depth": 2,
     "evidence": [
-      "domestic-asn-whois",
       "shared-maintainer",
       "origin-side-bgp-adjacency"
     ]
@@ -20431,17 +20474,6 @@
   },
   {
     "asn": 147039,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 147040,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -20777,6 +20809,17 @@
     ]
   },
   {
+    "asn": 149765,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 149766,
     "family": "cernet",
     "asset": "cernet",
@@ -20811,6 +20854,17 @@
   },
   {
     "asn": 149833,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 149835,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -20981,8 +21035,8 @@
   },
   {
     "asn": 150166,
-    "family": "cmcc",
-    "asset": "cmcc",
+    "family": "cernet",
+    "asset": "cernet",
     "score": 80,
     "depth": 2,
     "evidence": [
@@ -21057,17 +21111,6 @@
     ]
   },
   {
-    "asn": 150290,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 150325,
     "family": "cernet",
     "asset": "cernet",
@@ -21093,17 +21136,6 @@
     "asn": 150337,
     "family": "cernet",
     "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 150342,
-    "family": "chinanet",
-    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -21436,6 +21468,17 @@
     ]
   },
   {
+    "asn": 151213,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 151326,
     "family": "cernet",
     "asset": "cernet",
@@ -21594,6 +21637,17 @@
     "asn": 151470,
     "family": "cernet",
     "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 151490,
+    "family": "chinanet",
+    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -21779,17 +21833,6 @@
     ]
   },
   {
-    "asn": 152093,
-    "family": "cernet",
-    "asset": "cernet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
     "asn": 152107,
     "family": "cernet",
     "asset": "cernet",
@@ -21957,9 +22000,31 @@
     ]
   },
   {
+    "asn": 152324,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 152458,
     "family": "cernet",
     "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 152464,
+    "family": "chinanet",
+    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -22111,6 +22176,17 @@
     ]
   },
   {
+    "asn": 152893,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 152900,
     "family": "cernet",
     "asset": "cernet",
@@ -22191,6 +22267,17 @@
     "asn": 153164,
     "family": "chinanet",
     "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 153166,
+    "family": "cernet",
+    "asset": "cernet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -22331,9 +22418,9 @@
     ]
   },
   {
-    "asn": 153526,
-    "family": "cernet",
-    "asset": "cernet",
+    "asn": 153547,
+    "family": "chinanet",
+    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -22365,17 +22452,6 @@
   },
   {
     "asn": 153619,
-    "family": "chinanet",
-    "asset": "chinanet",
-    "score": 70,
-    "depth": 2,
-    "evidence": [
-      "shared-maintainer",
-      "origin-side-bgp-adjacency"
-    ]
-  },
-  {
-    "asn": 153655,
     "family": "chinanet",
     "asset": "chinanet",
     "score": 70,
@@ -22618,6 +22694,17 @@
     ]
   },
   {
+    "asn": 153966,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 153971,
     "family": "cernet",
     "asset": "cernet",
@@ -22706,7 +22793,29 @@
     ]
   },
   {
+    "asn": 154200,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 154213,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 154227,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -22729,6 +22838,28 @@
   },
   {
     "asn": 154260,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 154261,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 154262,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -22784,8 +22915,8 @@
   },
   {
     "asn": 154320,
-    "family": "cernet",
-    "asset": "cernet",
+    "family": "chinanet",
+    "asset": "chinanet",
     "score": 70,
     "depth": 2,
     "evidence": [
@@ -22926,6 +23057,17 @@
     ]
   },
   {
+    "asn": 154539,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 154540,
     "family": "chinanet",
     "asset": "chinanet",
@@ -22938,6 +23080,17 @@
   },
   {
     "asn": 154547,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 154563,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
@@ -23014,7 +23167,51 @@
     ]
   },
   {
+    "asn": 154843,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 154903,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
     "asn": 154904,
+    "family": "cernet",
+    "asset": "cernet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 155104,
+    "family": "chinanet",
+    "asset": "chinanet",
+    "score": 70,
+    "depth": 2,
+    "evidence": [
+      "shared-maintainer",
+      "origin-side-bgp-adjacency"
+    ]
+  },
+  {
+    "asn": 155126,
     "family": "cernet",
     "asset": "cernet",
     "score": 70,
